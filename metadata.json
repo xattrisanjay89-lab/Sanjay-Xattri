@@ -1,0 +1,8 @@
+{
+  "name": "Nexus AI Pro - Cinematic Multimedia Suite",
+  "description": "Professional-grade AI platform for 4K cinematic video production, long-form 1-hour generation, and neural audio synthesis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
